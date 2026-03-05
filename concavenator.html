@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+<div class="container">
+
+
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTooinbYKiznCBufnpKxkbnJk3NOAy4yxVkvw&s" alt="Image of the dinosaur">
+      </div>
+
+
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Concavenator</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:550</li>
+          <li>Weight:2100</li>
+          <li>Base Attack Damage:50</li>
+          <li>Heal Speed:1.25</li>
+          <li>Group Slot:2</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:3000</li>
+          <li>Sprint Speed:1100</li>
+          <li>Sprint Stamina Drain:0.6</li>
+          <li>Trot Speed:490</li>
+          <li>Sprint Duration:2:47</li>
+          <li>Stamina Recovery Rate:0.7</li>
+          <li>Sprint Swim Speed:450</li>
+          <li>Sprint Swim Duration:1:31</li>
+        </ul>
+      </div>
+
+
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD3uYVG9sdMAkBjKrDFA_mZO4osfyIuPx_3g&s">
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh40wluZhaKVG_ye2yUPWCOcMUx_IgkuVB1g&s">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/ConcaKick.jpg">
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Concavenator has a large hump over its hips, giving it a distinct appearance from the other medium-sized carnivores in Path of Titans. It has strong arms and long, sharp claws, which it uses to inflict bleed damage on its prey and outlast them in a battle of attrition. Conc is a hypercarnivore only eating fresh meat. But you can also become a fisher, being able to eat fish and shellfish. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+
+
+      </div>
+
+
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Riptide: Causes medium damage. Deals 65% increased damage if the target is wet. Damage is 60, 99 if the target is wet. Cooldown is 3s.</p>
+        <p>Rend: A delayed attack that deals medium Bleed and medium damage. Can trigger 'Bloodthirsty' if equipped. Costs 5 Stamina to use. Damage is 80 + 0.5 bleed. Cooldown is 10s.</p>
+        <p>Bite: Causes medium damage. Damage is 50. Cooldown is 1s.</p>
+        <p>Slash: A claw attack that causes bleeding. 35% increased Bleed if underwater and 35% increased damage if on land. Can trigger 'Bloodthirsty' if equipped. Damage is 45 + 0.35 Bleed (60.75 damage on land, 0.4725 Bleed in water). Cooldown is 6s.</p>
+        <p>Claw Attack: A claw attack that causes low damage and high bleed. Can trigger 'Bloodthirsty' if equipped. Damage is 35 + 0.4 bleed. Cooldown is 3s.</p>
+        <p>Surge: Increases oxygen capacity. Activate while swimming to dart forward and bite. Hitting a target reduces their swim speed by 15% for 30 seconds, up to 3 stacks, and tears off a meat chunk. Eating it restores 40% stamina and 40% oxygen. Can be triggered only once every 30 seconds. Costs 2.5 Stamina to use. Damage is 60. Cooldown is 15s.</p>
+        <p>Ripping Kick: Lunges forward, dealing medium bleed damage. Can trigger 'Bloodthirsty' if equipped. Costs 5 Stamina to use. Damage is 40 + 0.4 bleed. Cooldown is 4.5s.</p>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+  </div>
+
+
+
+
+</div>
+
+
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

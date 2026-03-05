@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+
+
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+
+
+
+
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+
+
+
+
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+
+
+
+
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+
+
+
+
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+
+
+
+
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+<div class="container">
+
+
+
+
+
+
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+
+
+
+
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+
+
+
+
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqG1I9P69Spb6klv7cEIV6Tvh6v881gyD6Sw&s" alt="Image of the dinosaur">
+      </div>
+
+
+
+
+
+
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Tylosaurus</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:950</li>
+          <li>Weight:5000</li>
+          <li>Base Attack Damage:65</li>
+          <li>Heal Speed:2</li>
+          <li>Group Slot:4</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:2000</li>
+          <li>Sprint Speed:160</li>
+          <li>Sprint Stamina Drain:1.6</li>
+          <li>Trot Speed:100</li>
+          <li>Sprint Duration:1:03</li>
+          <li>Stamina Recovery Rate:0.9</li>
+          <li>Sprint Swim Speed:900</li>
+          <li>Sprint Swim Duration:3:42</li>
+        </ul>
+      </div>
+
+
+
+
+
+
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <img src="https://preview.redd.it/a-tylosaurus-breaches-the-surface-after-a-long-dive-v0-ll61ulz2j8y91.png?width=640&crop=smart&auto=webp&s=9a71f8919416cc68543610969f7e4461eb2a698f">
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBOT0Z7QRimXsoInE3-t-NBAZaArtbRJ9Vtg&s">
+            <img src="https://i.redd.it/some-tylosaurus-pics-v0-uzq1m5p2xubg1.jpg?width=1920&format=pjpg&auto=webp&s=396cd5176f0ee2cb954ebfbca6dd25713867c16d">
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+
+
+
+
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          A giant marine reptile with a body shape reminiscent of a shark. The Tylosaurus' giant mouth is lined with countless knife-like teeth, along with a forked tongue which flickers like a snakes'. Tylo is a fully Aquatic creature, being so, his diet will start out, and stay, as a Fisher, only being able to eat meat and fish. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Bite: Attack causing piercing damage. Can be used to chew on clamped targets. Clamped targets will receive Fracture damage. Damage is 65 piercing, 22.s + 7.5 fracture clamped. Cooldown is 1.5s.</p>
+        <p>Clamp: Bite and hold onto enemies 3200 combat weight and lower for as long as your stamina allows, can move and drag them around. Immune to knockback while carrying another dinosaur. Costs 5 Stamina to use. Damage is 30, cooldown is 15s.</p>
+        <p>Charged Headbutt: Wind up a headbutt attack, and release it for a quick forward boost while dealing damage. 20% reduced movement speed while winding up. Costs 5 Stamina to use. Damage is 90. Cooldown is 7s.</p>
+        <p>Crushing Bite: Small damage and low Fracture. Can trigger a full Bone Break. Costs 2.5 Stamina to use. Damage is 45 + 20 fracture. Cooldown is 4s.</p>
+        <p>Bone Snap: Charge up the attack and inflict Fracture based on how long it's held. Can trigger a Bone Break on the target if they have a high amount of Fracture. Costs 5 Stamina to use. Damage is 105 + 40 fracture. Cooldown is 6s.</p>
+        <p>Water Doge: Activate to quickly dodge while swimming or diving. the direction of the dodge is based upon your movement. Can use Bone Snap while active. Costs 8 Stamina to use. Damage is nil, Cooldown is 10s.</p>
+        <p>Sweep: An attack that causes high damage. Deals no knockback. Must be in water to use. Costs 5 Stamina to use. Damage is 65. Cooldown is 8s.</p>
+      </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="container">
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/SpinoTLC3.jpg" alt="Image of the dinosaur">
+      </div>
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Spinosaurus</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:950</li>
+          <li>Weight:5500</li>
+          <li>Base Attack Damage:50</li>
+          <li>Heal Speed:1.25</li>
+          <li>Group Slot:5</li>
+          <li>Armor:1.1</li>
+          <li>Fall Resistance:2000</li>
+          <li>Sprint Speed:700</li>
+          <li>Sprint Stamina Drain:2.2</li>
+          <li>Trot Speed:375</li>
+          <li>Sprint Duration:0:45</li>
+          <li>Stamina Recovery Rate:0.666</li>
+          <li>Sprint Swim Speed:750</li>
+          <li>Sprint Swim Duration:2:47</li>
+        </ul>
+      </div>
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3cZ20qlcshnkdDJSOQUNy3ZXe6cfa7yFjrw&s">
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://pbs.twimg.com/media/GzYFRE-XAAAWXNJ.jpg">
+            <img src="https://cdna.artstation.com/p/assets/images/images/041/320/422/large/rebecca-slater-pathoftitans-win64-shipping-screenshot-2021-09-04-02-33-19-68.jpg?1631372256">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Spinosaurus is iconic for its humongous sail and eel-like tail. Its arms are large, though its legs are proportionately smaller compared to other big theropods. A small crest lies atop its slender snout, and its skull somewhat resembles a crocodile's at a glance. A semi-aquatic, hypercarnivore only being able to eat meat, the spino is considered an apex. Although starting at a hypercarnivore, you can change to a scavenger allowing you to eat noxious meat, carrion, shellfish, and bones, but  with a faster food and water drain. You could also change to the fisher, allowing you to eat meat and fish. With a moderate food and water drain. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+      </div>
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Lunging Snap:  Activate while swimming to dart forward and bite. Deals 35% increased damage if underwater. Can be used as a regular bite outside of water. Costs 8 Stamina when used in water. Cooldown lasts 10s in water, but 3 on land. Damage is 80 in water, 108 underwater, and 50 on land.</p>
+        <p>Snapjaw: A wind up attack applying 1 stack of 'Sliced' debuff. Adding 2 stacks instead of 1 if you are wet. Sliced reduces the movement speed of the target by 2%, and stacks up to 5 times. Upon reaching 5 stacks of Sliced, the target gains immunity to any additional Sliced stacks for 5 minutes. Cool down is 6s. Damage is 65</p>
+        <p>Bite: Causes medium damage. Damage is 50. is the first attack the ano has. Cooldown is 1.75s</p>
+        <p>Drenched Strike: A claw attack that causes medium damage. Deals 65% increased damage if you are wet. Apply the 'Sliced' Debuff if you are dry. Costs 4 Stamina to use. Damage is 50, 82.5 if condition is met. The cooldown is 6s.</p>
+        <p>Claw Slam: Slam your claws into the ground repeatedly up to 5 times, dealing damage in an Area of Effect of 5 meters. Continuously drains stamina while active. Deals knockback. Can be interrupted by knockback. Costs 4 Stamina to use. Damage is 40 + 0.5 knockback. Cooldown is 15s</p>
+        <p>Claw Attack: A claw attack that causes medium damage. Damage is 60. Cooldown is 2s</p>
+        <p>Lunge: Lunge forward when in water. Deals no damage. Costs 5 Stamina to use. Damage is 0. Cooldown is 25s</p>
+        <p>Undertow: Swing your tail to create a water vortex that creates a 15 meter Area of Effect damaging all nearby dinosaurs and pulling players towards you. Provides 50% armor for the duration of the attack when used in water. Usable on land as a normal Area of Effect attack dealing small knockback. Costs 4 Stamina to use. Damage is 70 in water, 90 + 10 knockback on land. Cooldown is 15s</p>
+        <p>Sweep: An attack that causes high damage. Deals knockback if in water. Damage is 65(+ 8 knockback in water). Cooldown is 7s on land, 15s in water</p>
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

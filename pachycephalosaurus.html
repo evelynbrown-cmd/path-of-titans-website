@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+<div class="container">
+
+
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/PachyTLCFamily.jpg" alt="Image of the dinosaur">
+      </div>
+
+
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Pachycephalosaurus</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:500</li>
+          <li>Weight:2000</li>
+          <li>Base Attack Damage:60</li>
+          <li>Heal Speed:1.67</li>
+          <li>Group Slot:2</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:3500</li>
+          <li>Sprint Speed:1050</li>
+          <li>Sprint Stamina Drain:0.6</li>
+          <li>Trot Speed:450</li>
+          <li>Sprint Duration:2:47</li>
+          <li>Stamina Recovery Rate:0.7</li>
+          <li>Sprint Swim Speed:250</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://i.ytimg.com/vi/V4QqjgtgEx4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCQTo9M-txl2q8y1r8f4B-ISmM-Cg">
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/pycpachys1.jpg">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8FH3HY22JZNjKbUSlyq1cthaL82y3FCgj-w&s">
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Pachycephalosaurus has a uniquely domed head. Its subspecies offer a range of head shapes referencing Dracorex and Stygimoloch due to their theorised relation to the dinosaur. The pachy starts as an herbivore, able to eat berries and fruit. But you can also change to a scavenger, allowed to eat noxious meat, fish, carrion and bones. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+
+
+      </div>
+
+
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Headbutt: A quick headbutt attack. Can be used while running. Damage is 60. Cooldown is 1.5s</p>
+        <p>Skull Bash: A head attack with a windup. Deals low damage but applies the 'Dazed' effect to its target for 3 seconds. While Dazed, movement speed is reduced by 5% and the target is unable to use active abilities. Targets can only be Dazed every 40 seconds. If this attack misses any target, you will become Dazed instead. Costs 5 Stamina to use. Damage is 40 + 3s dazed. Cooldown is 10s.</p>
+        <p>Charged headbutt: Charged up headbutt that deals low damage and Fracture. Fracture amount inflicted is determined by the length the ability is charged for. Costs 5 Stamina to use. Damage is 50 + 20 fracture. Cooldown is 10s.</p>
+        <p>Batter: A low damaging headbutt attack that rapidly turns to face behind you and change your direction, also knocking away all nearby targets. Your turn direction is determined by your camera. Costs 5 Stamina to use. Damage is 80 + 10 knockback + turn 180°. Cooldown is 4s.</p>
+        <p>Kick: A kick attack that causes medium damage and deals Knockback. Costs 5 Stamina to use. Damage is 40, 46 while airborne, + 10 knockback. Cooldown is 5s.</p>
+        <p>Charge: Charge forward in a line for up to 6 seconds causing damage to the first thing you hit. Causes Knockback. Costs 2.5 Stamina per second to use, up to 15 Stamina. Damage is 80 + 20 knockback. Cooldown is 15s.</p>
+        <p>Doge: A leaping dodge to the left or right based on camera direction. Costs 2.5 Stamina to use. No damage, cooldown is 8s.</p>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+  </div>
+
+
+
+
+</div>
+
+
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

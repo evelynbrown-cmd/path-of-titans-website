@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="container">
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDFfTrfoArLiIJDsgHZmw-jlizDv3bQ7QShg&s" alt="Image of the dinosaur">
+      </div>
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Eotriceratops</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:800</li>
+          <li>Weight:5500</li>
+          <li>Base Attack Damage:55</li>
+          <li>Heal Speed:1.9</li>
+          <li>Group Slot:5</li>
+          <li>Armor:1.1</li>
+          <li>Fall Resistance:2000</li>
+          <li>Sprint Speed:810</li>
+          <li>Sprint Stamina Drain:2.2</li>
+          <li>Trot Speed:420</li>
+          <li>Sprint Duration:0:45</li>
+          <li>Stamina Recovery Rate:0.666</li>
+          <li>Sprint Swim Speed:400</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://pbs.twimg.com/media/GFQFXqAbIAATOgp.jpg">
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwSXihBFhgkckROyz_RbOaOgGYpTE9uk99fA&s">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/EotrikeTLCPreview3.jpg">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Eotriceratops is a very large and stockily-built animal. It possesses three prominent horns on its head, two of which sit upon its massive frill. Its tail is rather short. The trike is a herbivore eating berries and fruit, but you can change to a forager being able to eat flowers, nuts, roots, and fruit. A quick run over the active abilites are included down below. Warning! Passive abilites can effect what certain abilites do, however, the passive ability details are not mentioned, nor are all of the abilites. Some may be mentioned, but not elaberated on.
+        </p>
+
+
+      </div>
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Head Slam: A slamming headbutt attack that costs stamina and deals high damage. Costs 3 Stamina to use. Damage is 85. Cooldown is 5s.</p>
+        <p>Headbutt: A quick headbutt attack that causes high damage. damage is 55, cooldown is 1.5s</p>
+        <p>Block: Negates damage of an incoming attack if it connects with the head, neck, or front of the body for up to 6 seconds. Uses stamina when activated. Damage is -45%, -90% with bony frill. Cooldown is 3s</p>
+        <p>Charge: Charge forward in a line at a speed of 1600 for up to 7 seconds, causing damage to anything you hit. Cannot be interrupted by Knockback. Must have a minimum of 30 (one third) Stamina to use. Costs 2 Stamina per second to use. Damage is 100, cooldown is 75s</p>
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

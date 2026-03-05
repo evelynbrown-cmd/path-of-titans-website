@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="container">
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://i.redd.it/1qkggei0fq4a1.png" alt="Image of the dinosaur">
+      </div>
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Thalassodromeus</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:525</li>
+          <li>Weight:1900</li>
+          <li>Base Attack Damage:40</li>
+          <li>Heal Speed:1.25</li>
+          <li>Group Slot:2</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:4000</li>
+          <li>Sprint Speed:1000</li>
+          <li>Sprint Stamina Drain:0.7</li>
+          <li>Trot Speed:350</li>
+          <li>Sprint Duration:2:23</li>
+          <li>Stamina Recovery Rate:0.9</li>
+          <li>Sprint Swim Speed:650</li>
+          <li>Sprint Swim Duration:1:31</li>
+          <li>Fly Speed:600</li>
+          <li>Flight Sprint Speed:1200</li>
+          <li>Sprint Fly Stamina Drain:0.65</li>
+          <li>Fly Sprint Duration:2:33</li>
+        </ul>
+      </div>
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://xboxwire.thesourcemediaassets.com/sites/2/2022/12/FlyerSunset4K-65399c56c53e30e15b90.jpg">
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="data:image/jpeg;base64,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">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuen_oiAbPT1BoY8OPHPguwy42ay1kkeUtYQ&s">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+           The Thalassodromeus is a medium-sized pterosaur known for its distinct and impressive crest. Thalassodromeus has large, powerful wings to carry itself up into the air, with loud and unique calls for communicating and signalling to others. Thalassodromeus is one of the most maneuverable playables in Path of Titans, able to travel easily on land, sky and sea. However, its proficiency in movement is offset by its fragility in combat. While being able to fly, the Thal is also a semi aquatic. This gives the Thal the diet option of, hyper carnivore, though, you are able to eat not just fresh meat, but also fish. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+      </div>
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Bite: Causes medium damage. Damage is 40. Cooldown is 1.5s</p>
+        <p>Peck: A strong bite attack against airborne targets, but weak against the rest.Damage is 70 to flying targets, 30 to targets on land or water.</p>
+        <p>Doge: Activate to quickly dodge on ground, air, or in water. The direction of the dodge is based upon your movement. Cannot be used while nose diving. Will be 25% weaker in water. Costs 8 Stamina to use. Damage is none, cooldown is 10s</p>
+        <p>Barrel Roll: Quickly dart forward dealing damage and knockback to all flying players in a small Area of Effect. While airborne, grounded dinosaurs won't be affected. Dinosaurs latched on/carried by yourself won't receive Knockback. Dinosaurs in water won't be affected. Costs 2 Stamina to use. Damage is 50 + 15 knockback. Cooldown is 12s.</p>
+        <p>Wing Slap: Swing your wings and slap targets. Not usable while in water. Costs 4 Stamina to use. Damage is 60. Cooldown is 7s.</p>
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,64 @@
+body {
+    background-color: #0f0f0f;
+    color: #e6e6e6;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebars */
+.sidebar-left,
+.sidebar-right {
+    background-color: #1c1c1c;
+    min-height: 100vh;
+    border-right: 2px solid #b30000;
+}
+
+/* Cards */
+
+
+.dino-card {
+    background-color: #1c1c1c;
+    border: 2px solid #811010;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-title {
+    color:white;
+}
+
+.dino-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #b30000;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #e6e6e6;
+}
+
+a:hover {
+    color: white;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #b30000;
+}
+
+
+
+  /*style4card*/
+
+    .dino-card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="container">
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://i.ytimg.com/vi/9AfW4K9ryPk/maxresdefault.jpg" alt="Image of the dinosaur">
+      </div>
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Latenivenatrix</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:400</li>
+          <li>Weight:1400</li>
+          <li>Base Attack Damage:40</li>
+          <li>Heal Speed:2.78</li>
+          <li>Group Slot:1</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:4000</li>
+          <li>Sprint Speed:1075</li>
+          <li>Sprint Stamina Drain:0.4</li>
+          <li>Trot Speed:600</li>
+          <li>Sprint Duration:4:10</li>
+          <li>Stamina Recovery Rate:0.9</li>
+          <li>Sprint Swim Speed:300</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://preview.redd.it/laten-tlc-made-us-do-unspeakable-things-v0-4b9xzlmtrixd1.jpg?width=1080&crop=smart&auto=webp&s=4947fb48dd8e0067be222c00b14f474bd3fd489a">
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/LatenivenatrixTLCPreview1.jpg">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/Laten1.jpg">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+        Latenivenatrix possesses winged arms, a fanned tail, and a sleek body almost entirely gowned in plumage. Like most other troodontids, each of its toes bear a sickle-shaped claw. The Laten starts as a hypercarnivore, being able to only eat fresh meat. However, you can change to a scavenger and be able to eat noxious meat, fish, carrion, and bones, with a faster food and water drain. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+      </div>
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Raptor Strikes: A quick attack that increases in power with each hit. Deals increased damage while latched. Stacks up to 5 times, each stack increasing damage by +35%, stacks last 30 seconds. Damage is 7-54.25 (-25% latched). cooldown is 1s.</p>
+        <p>Mangle: A bite attack that deals bleed damage to the target. While latched, this attack becomes a powerful attack that costs 2 Stamina to use. Damage is 30 + 0.4 Bleed (90 damage -50% while latched). Cooldown is 5s, 1s while latched.</p>
+        <p>Bite: Causes medium damage. Damage is 40, -50% latched. Cooldown is 1s.</p>
+        <p>Ripping Kick: Lunge forward, dealing medium bleed damage. Costs 4 Stamina to use. Damage is 30 + 0.3 bleed. Cooldown is 3s.</p>
+        <p>Puncture: A kick attack that can be used only while pouncing. Lowers bleed heal of the target by 20% and increases bleed damage for 60 seconds. Stacks up to 2 times. Damage is 30, -50% latched. Cooldown is 15s.</p>
+        <p>Pounce: Latch onto another creature, allowing you to perform attacks and other abilities. Release from the latch by jumping. Will automatically release when out of stamina. Deal 50% damage while latched. Damage is none. Cooldown is 12s.</p>
+        <p>Tail Fan:  Activate for a quick forward boost of speed. Costs 5 Stamina to use. No damage is dealt. Cooldown is 6s.</p>
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

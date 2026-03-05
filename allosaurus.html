@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="container">
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhBVFnID7tchNE1d69REGdVyWzg61xYkgCXQ&s" alt="Image of the dinosaur">
+      </div>
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Allosaurus</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:700</li>
+          <li>Weight:3500</li>
+          <li>Base Attack Damage:60</li>
+          <li>Heal Speed:1.4</li>
+          <li>Group Slot:3</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:2000</li>
+          <li>Sprint Speed:1000</li>
+          <li>Sprint Stamina Drain:1.1</li>
+          <li>Trot Speed:450</li>
+          <li>Sprint Duration:1:31</li>
+          <li>Stamina Recovery Rate:</li>
+          <li>Sprint Swim Speed:350</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeM85QsVQpGJ-UkQCXgr2UHRHliY6hT_Kb1w&s">
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://pbs.twimg.com/media/FFWcYPlWQAETm6s.jpg">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAjq4GC2mHUmvTbiDMN6Y3NtMee4f89JxZ2g&s">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+           Allosaurus' most notable feature are the crests which sit just atop its eyes, which are believed to have acted as a display feature, perhaps even some kind of armor. It tears into its prey not just with its teeth, but also its muscular arms. Its strong legs boost it which makes it not only an ideal Predator, but also an ideal fighter. Allo is a carnivore with a hypercarnivore diet only being allowed to eat fresh meat. However, you can become a scavenger and be able to eat noxious meat, fish, carrion, and bones. Food and water drain faster with this equipment. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+      </div>
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Hatchet Bite: A bite attack that causes low damage and high bleed. Costs 6 Stamina to use. Damage is 80 + 0.45 bleed. Cooldown is 4s.</p>
+        <p>Bite: Causes medium damage. Damage is 60. Cooldown is 1.5s</p>
+        <p>Claw Attack: A claw attack that causes low damage and high bleed. Damage is 40 + 1.5 bleed. Cooldown is 3s.</p>
+        <p>Tail Attack: Causes knockback. Damage is 15 + 6 knockback. Cooldown is 4s.</p>
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

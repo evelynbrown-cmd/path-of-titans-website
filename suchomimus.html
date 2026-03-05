@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="container">
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1viqo1alVHBzsDr7vtx2PVgii3jyf1sxR9g&s" alt="Image of the dinosaur">
+      </div>
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Suchomimus</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:700</li>
+          <li>Weight:4500</li>
+          <li>Base Attack Damage:40</li>
+          <li>Heal Speed:1.1</li>
+          <li>Group Slot:4</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:2100</li>
+          <li>Sprint Speed:950</li>
+          <li>Sprint Stamina Drain:1.6</li>
+          <li>Trot Speed:430</li>
+          <li>Sprint Duration:1:03</li>
+          <li>Stamina Recovery Rate:0.6</li>
+          <li>Sprint Swim Speed:640</li>
+          <li>Sprint Swim Duration:4:10</li>
+        </ul>
+      </div>
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://preview.redd.it/would-this-be-the-best-build-for-suchomimus-v0-rhkmq63oweqf1.png?auto=webp&s=cf3c5741338fb216152dbc843637d0866d40c4c2">
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://pbs.twimg.com/media/EGqdHN6WwAAEDcB.jpg">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/Sucho_fight_1600px.jpg">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Suchomimus is a large semi-aquatic carnivore with a long snout used to quickly move through water to bite at fish. It uses its claws to grab fish and ward off attackers. The Sucho or Spoon, starts as a hyper carnivore, only eating fresh meat. However, it can become a fisher being able to eat meat and fish, with a faster food drain. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+      </div>
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Shark Bite: Bite attack that will deal medium damage and small bleed, but will break off one of your teeth and stick it into your target. Bitten enemies will have reduced bleed heal rate by 7.5% and increased bleed damage per stack for 60 seconds. Each tooth will regrow in 60 seconds, and regenerate 25% faster if dry. Damage is 30 + 0.4 bleed(-7.5% to -25% bleed heal, +7.5% to +25% incoming bleed damage). Cooldown is 1.5s.</p>
+        <p>Riptide: Bite attack that bites 4 times and increases in power with each hit and deals up to 10% more damage if you are wet, and an additional up to 10% if the target is wet. This attack cools down faster while you are wet. Damage is 20, 22, 24, 26 (22-28 if one condition is met, 24-30 if both conditions are met)92 total per barrage (100 total if one condition is met, 108 if both conditions are met). Cooldown is 10s, 5s if wet.</p>
+        <p>Hooked Snap: A bite and claw attack. Each time you catch a fish, you will now gain 2 stacks of 'Hooked Snap', up to a maximum of 20 stacks. While these stacks are active, a Hooked Snap attack will deal 50% increased damage. Each successful bite will remove 1 stack of Hooked Snap. Damage is 50, 70 with hooked snap stack. Cooldown is 3.5s.</p>
+        <p>Bite: An attack that deals 15% more damage if you are dry, plus 15% additional damage if the target is also dry. Damage is 40 (46 if one condition met, 52 if both conditions met). Cooldown is 1.2s</p>
+        <p>Claw Barrage: A low damaging attack that swings 4 times and increases for every hit you land. Deals 15% increased damage to wet targets. Damage is 18, 22.5, 27, 31.5 (20.7, 25.2, 29.7, 34.2 to wet targets)99 total per barrage (109.8 if condition is met). Cooldown is 3s.</p>
+        <p>Claw Attack: A claw attack that applies bleed. This attack's base damage is increased by 15% while you are dry, plus an additional 15% if the target is also dry. Damage is 32 + 0.5 Bleed (36.8 if one condition is met, 41.6 if both conditions are met). Cooldown is 1.5s.</p>
+        <p>Backhand: A directional claw attack that deals low damage and causes knockback. If used while swimming, it splashes all targets in front of you within 25 meters, making them wet. Damage is 40 + 16 knockback. Cooldown is 5s.</p>
+        <p>Tail Attack: Causes knockback. Damage is 15 + 6 knockback. Cooldown is 4s.</p>
+        <p>Lunge: Lunge forward when in water. Costs 7.5 Stamina to use. No damage. Cooldown is 12s.</p>
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="container">
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYhrMPWhSGvWqYHY952lz5vOyv10WlLpzg0g&s" alt="Image of the dinosaur">
+      </div>
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Tyrannosaurs Rex</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:800</li>
+          <li>Weight:5500</li>
+          <li>Base Attack Damage:60</li>
+          <li>Heal Speed:1.9</li>
+          <li>Group Slot:5</li>
+          <li>Armor:1.1</li>
+          <li>Fall Resistance:2000</li>
+          <li>Sprint Speed:800</li>
+          <li>Sprint Stamina Drain:2.2</li>
+          <li>Trot Speed:420</li>
+          <li>Sprint Duration:0:45</li>
+          <li>Stamina Recovery Rate:0.666</li>
+          <li>Sprint Swim Speed:350</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://i.redd.it/ztpf32q9eos91.png">
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/trex_1600px.jpg">
+            <img src="https://preview.redd.it/whats-everyones-thoughts-on-the-new-tyrannosaurus-tlc-did-v0-xsi4xvmvgere1.jpg?width=640&crop=smart&auto=webp&s=25eb1abefdf00917bf83a321f908bbbb5d9377ad">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Tyrannosaurus is the heaviest terrestrial predator known to have ever inhabited the planet. With a jaw five feet in length, it was capable of delivering a bone-crushing bite force. In Path of Titans, Tyrannosaurus is not feathered. This is due to the disproven theory that larger dinosaurs could have feathers. As a large Rex, you will start as a hypercarnivore, and you will stay at a hyper carnivore, only eating fresh meat. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+      </div>
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Bite: Causes high damage and can be used to chew on clamped targets. Damage is 60, 20 + 7.5 fracture while clamping target. Cooldown is 1.5s.</p>
+        <p>Clamp: Bite and hold onto enemies with a combat weight of 2700 or less for as long as your stamina allows, and can move and drag them around. Immune to knockback while carrying another dinosaur. Costs 10 Stamina to use. Damage is 30, cooldown is 10s. You can clamp pretty much anything.</p>
+        <p>Crushing Bite: A low damage attack that also deals low Fracture damage. Deals 25% increased damage to fractured and bone broken targets. Can trigger a full Bone Break. Costs 10 Stamina to use. Damage is 40 + 20 fracture, 50 to already fractured targets. Cooldown is 5s.</p>
+        <p>Bone Snap: Charge up the attack and inflict Fracture based on how long it's held. This attack will trigger a Bone Break if it hits an opponent with a high amount of Fracture. Costs 10 Stamina to use. Damage is 85 + 40 fracture. Cooldown is 6s.</p>
+        <p>Tail Attack: An attack that causes light damage and causes knockback. Damage is 15 + 9 knockback. Cooldown is 4s.</p>
+      </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+<div class="container">
+
+
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://wallpapercave.com/wp/wp15291233.jpg" alt="Image of the dinosaur">
+      </div>
+
+
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Iguanodon</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:850</li>
+          <li>Weight:4000</li>
+          <li>Base Attack Damage:40</li>
+          <li>Heal Speed:1.6</li>
+          <li>Group Slot:4</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:2000</li>
+          <li>Sprint Speed:1000</li>
+          <li>Sprint Stamina Drain:1.6</li>
+          <li>Trot Speed:340</li>
+          <li>Sprint Duration:1:03</li>
+          <li>Stamina Recovery Rate:0.7</li>
+          <li>Sprint Swim Speed:450</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://i.redd.it/finally-got-melanistic-on-my-boy-the-iggy-before-the-v0-1hlb9y7na4ec1.jpg?width=1920&format=pjpg&auto=webp&s=9d0055278c1464e8a39b377d2cceea3d52e07445">
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Slj9ycQ-iithYXbBtn1dOin9iJ7IKp60QA&s">
+            <img src="https://res.cloudinary.com/featureupvote/image/upload/f_auto/teva6ewotdspqec7kb6m.jpg">
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Iguanodon's most iconic feature is its spiked thumb, which is believed to have served a combative purpose. Though it spends most of its time as a quadruped, it will rear up on its hind legs to run. Iggy starts as a herbivore, eating berries and fruit. Though it can become a forager eating flowers, nuts, roots, and fruit. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+
+
+      </div>
+
+
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Thumb Barrage: A quick attack that increases in power with each hit. Forces you into a bipedal stance. Damage is 40, 46, 52. Cooldown is 2.5s.</p>
+        <p>Block: Negates 50% damage of an incoming attack if it connects with the head, neck, or body. Can hold for up to 4 seconds. Costs 5 Stamina to use + 0.5 Stamina per second. Forces you into a bipedal stance. Damage is -50%. Cooldown is 3s.</p>
+        <p>Arm Slam: While standing bipedal, slam your arms down to inflict armor piercing damage. Cannot be interrupted by Knockback. Damage is 80 piercing + 20 fracture. Cooldown is 5s.</p>
+        <p>Tail Attack: An attack that causes light damage. Causes Knockback. Damage is 20 + 6 knockback. Cooldown is 4s</p>
+        <p>Charge: Charge forward in a line for up to 5 seconds causing damage to anything you hit. Costs 5 Stamina to use + 7.5 Stamina per second. Damage is 85, cooldown is 20s.</p>
+        <p>Back Kick: A kick attack that causes high damage. Requires slow movement to use. Costs 10 Stamina to use. Damage is 70, cooldown is 3.5s</p>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+  </div>
+
+
+
+
+</div>
+
+
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

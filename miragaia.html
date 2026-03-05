@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+<div class="container">
+
+
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7WrlcrkyHhn2mjOUdPkR6lKO-_TuFkcCExw&s" alt="Image of the dinosaur">
+      </div>
+
+
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Miragaia</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:650</li>
+          <li>Weight:3500</li>
+          <li>Base Attack Damage:55</li>
+          <li>Heal Speed:1.5</li>
+          <li>Group Slot:3</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:2000</li>
+          <li>Sprint Speed:990</li>
+          <li>Sprint Stamina Drain:1</li>
+          <li>Trot Speed:355</li>
+          <li>Sprint Duration:1:40</li>
+          <li>Stamina Recovery Rate:0.8</li>
+          <li>Sprint Swim Speed:240</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://i.redd.it/just-some-miragaia-photos-i-took-v0-kftczqw44ejd1.jpg?width=2880&format=pjpg&auto=webp&s=3e5bc1b16e80ef7b83804f84d85bc4c8144f547a">
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/MiragaiaImage4.jpg">
+            <img src="https://pbs.twimg.com/media/HCBc-f6XAAA2Ng_.jpg">
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Miragaia is a stegosaur, possessing a long neck and a back full of sharp plates that extend from its head to the tip of its tail. Similarly to Kentrosaurus, its thagomizer consists of its entire tail, and it was most likely used to deter predators. Mira is an herbivore eating fruit and berries. It can also become a forager eating flowers, nuts, roots, and fruit. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+
+
+      </div>
+
+
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Lash: Flail your tail aggressively, knocking back all enemies behind you for medium damage and applying venom or toxin (dependent on your equipped Hide ability). Costs 10 Stamina to use. Damage is 80 + 5 Knockback (+ 0.5 Venom OR + 0.5 Toxin dependent on Hide). Cooldown is 6s</p>
+        <p>Tail Swing: Charge up the attack and inflict more venom or toxin based on how long it's held (dependent on your equipped Hide ability). The direction of the tail swing depends on your camera aim. Damage is 95 (+ 1 Venom OR + 0.75 Toxin dependent on Hide). Cooldown is 6s</p>
+        <p>Tail Barrage: A low damaging tail attack that swings 3 times consecutively with a wide range. Applies more stacks of venom or toxin for every hit (dependent on your equipped Hide ability). Damage is 40, 40, 40 + 4 Knockback (+ 0.3125 Venom per hit OR + 0.3125 Toxin per hit dependent on Hide). Cooldown is 6s</p>
+        <p>Tail Attack: A medium damaging tail attack that also applies venom or toxin (dependent on your equipped Hide ability). The direction of the tail swing depends on your camera aim. Damage is 55 (+ 0.5 Venom OR + 0.25 Toxin dependent on Hide). Cooldown is 3s.</p>
+        <p>Detonate: A tail attack in a 6 meter radius that converts all venom status effects on the enemy into instant raw damage. If there are no venom effects on the enemy, it instead only deals very low damage. Costs 1 Stamina to use. Does NOT convert toxin into raw damage as in-game description states. Damage is 20 + 0-112.5 depending on Venom (112.5 requires the enemy have full Venom). Cooldown is 8s.</p>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+  </div>
+
+
+
+
+</div>
+
+
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

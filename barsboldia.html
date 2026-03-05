@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+
+
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+
+
+
+
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+
+
+
+
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+
+
+
+
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+
+
+
+
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+
+
+
+
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+<div class="container">
+
+
+
+
+
+
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+
+
+
+
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+
+
+
+
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://pbs.twimg.com/media/EJC_MPgX0AESI3X.jpg" alt="Image of the dinosaur">
+      </div>
+
+
+
+
+
+
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Barsboldia</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:950</li>
+          <li>Weight:5500</li>
+          <li>Base Attack Damage:20 + 12 knockback</li>
+          <li>Heal Speed:1.75</li>
+          <li>Group Slot:5</li>
+          <li>Armor:1.1</li>
+          <li>Fall Resistance:2000</li>
+          <li>Sprint Speed:850</li>
+          <li>Sprint Stamina Drain:2</li>
+          <li>Trot Speed:420</li>
+          <li>Sprint Duration:0:50</li>
+          <li>Stamina Recovery Rate:0.666</li>
+          <li>Sprint Swim Speed:300</li>
+          <li>Sprint Swim Duration:1:31</li>
+        </ul>
+      </div>
+
+
+
+
+
+
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://preview.redd.it/barsboldia-tlc-v0-mnd3k21imm0f1.png?width=640&crop=smart&auto=webp&s=70509aaa3be3ccc7cc66c8c3334978ccb1f1d680">
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/Barsboldia%201600px_11.jpg">
+            <img src="https://pbs.twimg.com/media/EJC_MPdW4AIMFRu.jpg">
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+
+
+
+
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          The Barsboldia is twice the size of the Lambeosaurus, making it the tallest (official) creature in the game. It has a large nose that vibrates when it calls, creating a deep bellowing noise. There's a lot of hanging skin under its neck, similar to the dewlaps of cattle.The Bars starts as a herbivore only eating berries and fruit. However, you can become a forager, and eat flowers, nuts, roots, and fruit. You do have a fast food drain. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Kick: A kick attack that causes low damage and knockback. Will put you in a bipedal stance when used. Damage is 40 + 8 knockback. Cooldown is 3.5s.</p>
+        <p>Dash: Quickly dash forward for up to 3 seconds. Must be Sprinting to use. Cannot be interrupted by Knockback. Costs 1 Stamina per second to use. Damage is none, cooldown is 20s.</p>
+        <p>Smash: Wind up this attack for up to 4.5 seconds and inflict damage based on the length of time it's charged for. Reaches a 15 meter Area of Effect distance. Costs 8 Stamina to use. Damage is 150. Cooldown is 12s</p>
+        <p>Tail Slam: A tail attack that slams the ground and deals medium damage. Reaches a 5 meter Area of Effect distance. Puts you back into a quadrupedal stance. Costs 2.5 Stamina to use. Damage is 70. Cooldown is 4.5s</p>
+        <p>Tail Attack: An attack that causes light damage. Damage is 20 + 12 knockback. Cooldown is 4s.</p>
+        <p>Sweep: Low reaching tail attack that deals medium damage and no knockback. Damage is 110. Cooldown is 17s.</p>
+      </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

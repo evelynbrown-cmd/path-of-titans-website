@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+<div class="container">
+
+
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://media.indiedb.com/cache/images/games/1/72/71331/thumb_620x2000/kentro.jpg" alt="Image of the dinosaur">
+      </div>
+
+
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>kentrosaurus</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:575</li>
+          <li>Weight:2500</li>
+          <li>Base Attack Damage:40 + 0.4 bleed</li>
+          <li>Heal Speed:1.25</li>
+          <li>Group Slot:2</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:2600</li>
+          <li>Sprint Speed:1050</li>
+          <li>Sprint Stamina Drain:0.7</li>
+          <li>Trot Speed:370</li>
+          <li>Sprint Duration:2:23</li>
+          <li>Stamina Recovery Rate:0.84</li>
+          <li>Sprint Swim Speed:240</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://images.squarespace-cdn.com/content/v1/5bb02004d74562f45014f525/f49d1c59-b091-4162-b2f3-d2cd6158db04/KentrosauruseKorgi.png">
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/KentroTLCPreview1.jpg">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/KentrosaurusTLCPreview.jpg">
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Of the three Stegosauridae members currently in-game, Kentrosaurus is the smallest genus. Much like its larger cousin, it possesses rows of spikes that extend from its neck to its tail. However, these structures aren't just for display. They are extremely sharp, and will injure whatever touches it. Kentro is a herbivore able to eat berries and fruit. But you can be a forager and eat flowers, nuts, roots, and fruit. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+
+
+      </div>
+
+
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Juke: Rapidly turn to face behind you and change your direction. The direction of your turn is based on camera direction. Costs 2.5 Stamina to use. Damage is 0, cooldown is 10s.</p>
+        <p>Puncture: Tail attack that will deal low damage and turns you 90 degrees, but will break off one of your tail spines and impale it into your target. Punctured enemies will suffer increased bleed damage and have reduced bleed heal rate by 5% per stack. Debuff lasts 60 seconds unless refreshed by a new Puncture. Each of your missing tail spines will regrow in 1 minute. The direction of your attack is based on camera direction. Damage is 10 + 90° turn. cooldown is 1.5s.</p>
+        <p>Tail Swing: Charge up the attack and inflict bleed based on how long it's held. The direction of your attack is based on camera direction. Damage is 75 + 0.75 bleed. Cooldown is 3s.</p>
+        <p>Detonate: A tail attack in a 4.5 meter radius that converts bleed status effects on the enemy into instant raw damage. If there are no bleed effects on the enemy, it instead only deals very low damage. Costs 5 Stamina to use. Damage is 20 + 0-112.5 depending on the bleed. Cooldown is 8s.</p>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+  </div>
+
+
+
+
+</div>
+
+
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+<div class="container">
+
+
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxJtLKZ7OnxbJlBtIv6w9WVoKU11jeJrGopg&s" alt="Image of the dinosaur">
+      </div>
+
+
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Hatzegopteryx</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:600</li>
+          <li>Weight:3100</li>
+          <li>Base Attack Damage:60</li>
+          <li>Heal Speed:1.4</li>
+          <li>Group Slot:3</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:4000</li>
+          <li>Sprint Speed:1000</li>
+          <li>Sprint Stamina Drain:1.6</li>
+          <li>Trot Speed:640</li>
+          <li>Sprint Duration:1:03</li>
+          <li>Stamina Recovery Rate:0.6</li>
+          <li>Sprint Swim Speed:250</li>
+          <li>Sprint Swim Duration:2:23</li>
+          <li>Sprint Flight Speed:600</li>
+          <li>Sprint Flight Duration:0:50</li>
+        </ul>
+      </div>
+
+
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://i.ytimg.com/vi/5I8D5f8bWwQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCj1Aa_0GacbP55mASXuVu17T7XMg">
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://dinosaur-web-space.sfo2.cdn.digitaloceanspaces.com/BlogImages/Hatz1.jpg">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX2hiQeCykrLnarTv-CRz1_Z0FM7dX641_mw&s">
+          </div>
+        </div>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          With a gargantuan skull and wings spanning 32-40 feet in width, Hatzegopteryx is the largest pterosaur to have ever existed. Despite its giant appearance, it was a lightweight creature with hollow bones. Hatz starts as a hypercarnivore, only eating fresh meat. But you can change to a scavenger and be able to eat noxious meat, carrion, and bones. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+
+
+      </div>
+
+
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Clamp: Bite and hold onto enemies with a combat weight of 2100 or less to carry them around for as long as your stamina allows. Holding onto the creature will slowly drain your stamina by 0.25 per second. Can be used for flying. Costs 8 Stamina to use. Damage is 1, cooldown is 7s.</p>
+        <p>Pack: A quick peck attack. Restore 2 Stamina per second for 5 seconds for every attack you inflict. Deals no damage to grounded targets while flying. Damage is 60 while landed, 50 to aerial targets while flying. Cooldown is 1.5s.</p>
+        <p>Peck Barrage: A quick attack that hits 3 times and increases in power with each hit. Can only be used while grounded. Gain 50% increased knockback resistance while active. Damage is 40,46,54. Cooldown is 4s.</p>
+        <p>Flail: Thrash in a small Area of Effect using your wings, dealing damage and pulling flying players towards you in a 15 meter radius. While airborne, it deals no damage or knockback to grounded dinosaurs. Any dinosaur in water, latched on/carried by yourself will not be affected. Increases armor by 25% and makes you immune to impact damage while active. Costs 2 Stamina to use. Damage is 50, cooldown is 10s.</p>
+        <p>Barrel Roll: Quickly dart forward dealing damage and knockback to all flying players in a small Area of Effect of 12 meters. While airborne, it deals no damage or knockback to grounded dinosaurs. Any dinosaur in water, latched on/carried by yourself will not be affected. Costs 2 Stamina to use. Damage is 50 + 15 knockback, 50 + 22 knockback with Forceful Blows. Cooldown is 12s.</p>
+        <p>Wing Beat: Deals light damage, scaling with the distance, and heavy knockback to all dinosaurs in front of you. Can apply 'Dazed'. Deals less damage to carried dinosaurs. Any dinosaur in water, latched on/carried by yourself will not be affected. While airborne, it deals no damage or knockback to grounded dinosaurs. Not usable in water. Damage is 5 + 4 (16) Knockback while landed 10 + 15 Knockback to aerial targets while flying. 5 + 6 (24) Knockback with Forceful Blows. 10 + 22 Knockback with Forceful Blows to aerial targets while flying. Cooldown is 5s.</p>
+        <p>Stab: A high damage peck. Can only be used while grounded. Deals normal and armor piercing damage, counting as 2 hits. Costs 3 Stamina to use. Damage is 40 + 40 piercing. Cooldowns is 4s.</p>
+      </div>
+
+
+
+
+    </div>
+
+
+
+
+  </div>
+
+
+
+
+</div>
+
+
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+

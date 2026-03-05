@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinosaur Info</title>
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      background-color: #000; /* black background */
+      color: #fff; /* white text */
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+
+    .card {
+      background-color: #111; /* dark card background */
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(139, 0, 0, 0.5); /* faint dark-red glow */
+      margin-bottom: 20px;
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      color:white;
+    }
+
+
+    .card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
+    }
+
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+
+    .row-gap {
+      row-gap: 20px;
+    }
+
+
+    .title-align {
+      text-align:center;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="container">
+
+
+  <!-- Main Row -->
+  <div class="row row-gap">
+
+
+    <!-- Left Column -->
+    <div class="col-lg-8">
+
+
+      <!-- Image Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoyBp2RQg_YUqmqurCp5g-uihuoerNNtY-Aw&s" alt="Image of the dinosaur">
+      </div>
+
+
+      <!-- Stats Card -->
+       <div class="title-align">
+        <h5>Achillobator</h5>
+      </div>
+      <div class="card">
+        <h5>Stats(without ability stat changes)</h5>
+        <ul>
+          <li>Health:550</li>
+          <li>Weight:2200</li>
+          <li>Base Attack Damage:55</li>
+          <li>Heal Speed:1.5</li>
+          <li>Group Slot:2</li>
+          <li>Armor:1</li>
+          <li>Fall Resistance:3200</li>
+          <li>Sprint Speed:1050</li>
+          <li>Sprint Stamina Drain:0.7</li>
+          <li>Trot Speed:600</li>
+          <li>Sprint Duration:2:23</li>
+          <li>Stamina Recovery Rate:0.9</li>
+          <li>Sprint Swim Speed:300</li>
+          <li>Sprint Swim Duration:1:06</li>
+        </ul>
+      </div>
+
+
+      <!-- Links Card -->
+      <div class="row row-gap">
+        <div class="col-md-6">
+          <div class="card">
+            <a href="index.html" class="text-decoration-none text-white">Back to homepage</a>
+            <br>
+            <br>
+            <br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeh_roh9O0LjE8_upQRrsZPlRyNrt9OJ33Aw&s">
+          </div>
+        </div>
+
+
+        <div class="col-md-6">
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSAKEEyxLPKRp1bdHw_r3dmVlToMAjvmwNcg&s">
+            <img src="https://pbs.twimg.com/media/G_77XeDXkAAvQZx.jpg">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+    <!-- Right Column -->
+    <div class="col-lg-4">
+
+
+      <!-- Description Card -->
+      <div class="card mb-3">
+        <h5>Description</h5>
+        <p>
+          Achillobator possesses all the same traits of its smaller Dromaeosaur relatives, bearing a feathered body, winged arms, and sickle-claw toes, albeit on a massive scale. Reaching up to 16 feet long, it was gargantuan for a dromaeosaur. Being a Hyper carnivore, Achillo only eats fresh meat. However, you can change to scavenger, allowing you to eat noxious meat, fish (good luck catching any), carrion, and bones. This does cause faster food and water drain. A quick run over the active abilities are included down below. Warning! Passive abilities can affect what certain abilities do, however, the passive ability details are not mentioned, nor are all of the abilities. Some may be mentioned, but not elaborated on.
+        </p>
+
+
+      </div>
+
+
+      <!-- Info Card -->
+      <div class="card">
+        <h5>Gameplay Info</h5>
+        <p>Bite: Causes medium damage. Damage is 55, -40% while latched. Cooldown is 1.5s</p>
+        <p>Raptor Strikes: A quick attack that increases in power with each successful hit. Stacks up to 5 times, stacks last 30 seconds. While latched, this attack becomes a powerful attack that has a scaling stamina cost. Damage is 6-54, 140 damage -40% while latched. Cooldown is 1s, 1.5s while latched</p>
+        <p>Claw Attack: Causes medium damage, and deals additional damage if used while pounced onto an enemy. Damage is 60, -30% latched. Cooldown is 4s</p>
+        <p>Cruel Swipe: A claw attack that deals more damage to heavier enemies. Damage is 30, could range from 5-130 base damage depending of targets weight. Cooldown is 6s</p>
+        <p>Pounce: Latch onto another creature with a combat weight of 4,000 or higher, allowing you to perform attacks and other abilities. Release from the latch by jumping. Will automatically release when out of stamina. Only works on heavy targets. Deal 40% less damage while latched. Damage is 0. Cooldown is ~4s-6s</p>
+        <p>Ripping Kick: Lunges forward, dealing medium bleed damage. Costs 4 Stamina to use. Damage is 40 + 0.4 bleed. Cooldown is 4s</p>
+    </div>
+
+
+    </div>
+
+
+  </div>
+
+
+</div>
+
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
